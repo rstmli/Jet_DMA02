@@ -60,24 +60,24 @@ public class Main {
 
 //
 //
-//    System.out.print("Enter number: ");
-//    int input = scanner.nextInt();
-//    int num = input;
-//    int reverse = 0;
-//    // TODO: while
-//    while(input>0){
-//      reverse*=10;
-//      reverse+=input%10;
-//      input/=10;
-//    }
-//    //TODO: for
-//    for(int i = input;i>0;i/=10){
-//      reverse*=10;
-//      reverse+=i%10;
-//    }
-//
-//    if(reverse == num) System.out.println(num + " ededi polindrom ededdir tersden oxunanda: " + reverse);
-//    else System.out.println(num + " ededi polindrom eded deyil tersden oxunanda: " + reverse);
+    System.out.print("Enter number: ");
+    int input = scanner.nextInt();
+    int num = input;
+    int reverse = 0;
+    // TODO: while
+    while(input>0){
+      reverse*=10;
+      reverse+=input%10;
+      input/=10;
+    }
+    //TODO: for
+    for(int i = input;i>0;i/=10){
+      reverse*=10;
+      reverse+=i%10;
+    }
+
+    if(reverse == num) System.out.println(num + " ededi polindrom ededdir tersden oxunanda: " + reverse);
+    else System.out.println(num + " ededi polindrom eded deyil tersden oxunanda: " + reverse);
 
 
     int num1 = scanner.nextInt();
